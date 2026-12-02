@@ -47,7 +47,7 @@ RR.RANKS = {
         id        = "CHALLENGER",
         name      = "Challenger",
         minScore  = 4132,
-        wingScore = 4156,   -- always winged
+        wingScore = 4157,   -- always winged
         -- Wings use a gold→ice-blue gradient (see UI.lua ApplyWingsColor).
         -- This color is used for text, glow, and HUD elements.
         color     = { r = 1.000, g = 0.820, b = 0.000 },
@@ -61,8 +61,8 @@ RR.RANKS = {
     {
         id        = "GRANDMASTER",
         name      = "Grandmaster",
-        minScore  = 4021,
-        wingScore = 4060,
+        minScore  = 4022,
+        wingScore = 4061,
         color     = { r = 1.000, g = 0.180, b = 0.180 },
         icon      = MEDIA .. "Ranks\\grandmaster.png",
         emblem    = MEDIA .. "Emblems\\emblem-grandmaster.png",
@@ -75,7 +75,7 @@ RR.RANKS = {
         id        = "MASTER",
         name      = "Master",
         minScore  = 3896,
-        wingScore = 3941,
+        wingScore = 3942,
         color     = { r = 0.720, g = 0.220, b = 1.000 },
         icon      = MEDIA .. "Ranks\\master.png",
         emblem    = MEDIA .. "Emblems\\emblem-master.png",
@@ -88,7 +88,7 @@ RR.RANKS = {
         id        = "DIAMOND",
         name      = "Diamond",
         minScore  = 3651,
-        wingScore = 3741,
+        wingScore = 3742,
         color     = { r = 0.120, g = 0.420, b = 1.000 },
         icon      = MEDIA .. "Ranks\\diamond.png",
         emblem    = MEDIA .. "Emblems\\emblem-diamond.png",
@@ -100,7 +100,7 @@ RR.RANKS = {
     {
         id        = "EMERALD",
         name      = "Emerald",
-        minScore  = 3481,
+        minScore  = 3482,
         wingScore = 3565,
         color     = { r = 0.040, g = 0.880, b = 0.420 },
         icon      = MEDIA .. "Ranks\\emerald.png",
@@ -114,7 +114,7 @@ RR.RANKS = {
         id        = "PLATINUM",
         name      = "Platinum",
         minScore  = 3135,
-        wingScore = 3290,
+        wingScore = 3291,
         color     = { r = 0.000, g = 0.580, b = 0.720 },
         icon      = MEDIA .. "Ranks\\platinum.png",
         emblem    = MEDIA .. "Emblems\\emblem-platinum.png",
@@ -218,7 +218,7 @@ RR.MIN_SCORED_LEVEL = 90
 
 -- ── Top 100 threshold ─────────────────────────────────────────────────────
 -- Updated periodically. Players at or above this score get a special aura.
-RR.TOP_100_SCORE = 4256
+RR.TOP_100_SCORE = 4257
 
 --- Returns true if the given score qualifies for Top 100.
 ---
