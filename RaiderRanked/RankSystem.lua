@@ -47,7 +47,7 @@ RR.RANKS = {
         id        = "CHALLENGER",
         name      = "Challenger",
         minScore  = 4134,
-        wingScore = 4164,   -- always winged
+        wingScore = 4167,   -- always winged
         -- Wings use a gold→ice-blue gradient (see UI.lua ApplyWingsColor).
         -- This color is used for text, glow, and HUD elements.
         color     = { r = 1.000, g = 0.820, b = 0.000 },
@@ -62,7 +62,7 @@ RR.RANKS = {
         id        = "GRANDMASTER",
         name      = "Grandmaster",
         minScore  = 4026,
-        wingScore = 4070,
+        wingScore = 4071,
         color     = { r = 1.000, g = 0.180, b = 0.180 },
         icon      = MEDIA .. "Ranks\\grandmaster.png",
         emblem    = MEDIA .. "Emblems\\emblem-grandmaster.png",
@@ -87,7 +87,7 @@ RR.RANKS = {
     {
         id        = "DIAMOND",
         name      = "Diamond",
-        minScore  = 3653,
+        minScore  = 3654,
         wingScore = 3747,
         color     = { r = 0.120, g = 0.420, b = 1.000 },
         icon      = MEDIA .. "Ranks\\diamond.png",
@@ -113,7 +113,7 @@ RR.RANKS = {
     {
         id        = "PLATINUM",
         name      = "Platinum",
-        minScore  = 3136,
+        minScore  = 3137,
         wingScore = 3293,
         color     = { r = 0.000, g = 0.580, b = 0.720 },
         icon      = MEDIA .. "Ranks\\platinum.png",
@@ -126,7 +126,7 @@ RR.RANKS = {
     {
         id        = "GOLD",
         name      = "Gold",
-        minScore  = 2786,
+        minScore  = 2787,
         wingScore = 3005,
         color     = { r = 1.000, g = 0.780, b = 0.000 },
         icon      = MEDIA .. "Ranks\\gold.png",
