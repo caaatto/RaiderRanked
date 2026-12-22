@@ -18,12 +18,12 @@ local ADDON_NAME, RR = ...
 RR.CUTOFFS = { us = {}, eu = {}, all = {} }
 
 RR.CUTOFFS.eu.all = {
-    top100Score = 4268,
-    CHALLENGER  = { minScore = 4144, wingScore = 4197 },
-    GRANDMASTER = { minScore = 4036, wingScore = 4093 },
-    MASTER      = { minScore = 3906, wingScore = 3967 },
-    DIAMOND     = { minScore = 3657, wingScore = 3757 },
-    EMERALD     = { minScore = 3492, wingScore = 3577 },
+    top100Score = 4270,
+    CHALLENGER  = { minScore = 4146, wingScore = 4205 },
+    GRANDMASTER = { minScore = 4038, wingScore = 4099 },
+    MASTER      = { minScore = 3907, wingScore = 3968 },
+    DIAMOND     = { minScore = 3657, wingScore = 3758 },
+    EMERALD     = { minScore = 3493, wingScore = 3578 },
     PLATINUM    = { minScore = 3139, wingScore = 3297 },
     GOLD        = { minScore = 2788, wingScore = 3006 },
     SILVER      = { minScore = 1415, wingScore = 2376 },
@@ -32,13 +32,13 @@ RR.CUTOFFS.eu.all = {
 }
 
 RR.CUTOFFS.eu.horde = {
-    top100Score = 4268,
-    CHALLENGER  = { minScore = 4023, wingScore = 4197 },
-    GRANDMASTER = { minScore = 3976, wingScore = 4000 },
-    MASTER      = { minScore = 3812, wingScore = 3894 },
-    DIAMOND     = { minScore = 3662, wingScore = 3737 },
-    EMERALD     = { minScore = 3461, wingScore = 3561 },
-    PLATINUM    = { minScore = 3142, wingScore = 3273 },
+    top100Score = 4270,
+    CHALLENGER  = { minScore = 4024, wingScore = 4205 },
+    GRANDMASTER = { minScore = 3977, wingScore = 4001 },
+    MASTER      = { minScore = 3813, wingScore = 3895 },
+    DIAMOND     = { minScore = 3663, wingScore = 3738 },
+    EMERALD     = { minScore = 3462, wingScore = 3562 },
+    PLATINUM    = { minScore = 3143, wingScore = 3274 },
     GOLD        = { minScore = 2788, wingScore = 2941 },
     SILVER      = { minScore = 1415, wingScore = 2376 },
     BRONZE      = { minScore =  333, wingScore =  765 },
@@ -46,13 +46,13 @@ RR.CUTOFFS.eu.horde = {
 }
 
 RR.CUTOFFS.eu.alliance = {
-    top100Score = 4268,
-    CHALLENGER  = { minScore = 4195, wingScore = 4197 },
-    GRANDMASTER = { minScore = 4147, wingScore = 4171 },
-    MASTER      = { minScore = 3977, wingScore = 4062 },
-    DIAMOND     = { minScore = 3809, wingScore = 3893 },
-    EMERALD     = { minScore = 3586, wingScore = 3698 },
-    PLATINUM    = { minScore = 3210, wingScore = 3369 },
+    top100Score = 4270,
+    CHALLENGER  = { minScore = 4199, wingScore = 4205 },
+    GRANDMASTER = { minScore = 4150, wingScore = 4175 },
+    MASTER      = { minScore = 3980, wingScore = 4065 },
+    DIAMOND     = { minScore = 3812, wingScore = 3896 },
+    EMERALD     = { minScore = 3587, wingScore = 3699 },
+    PLATINUM    = { minScore = 3211, wingScore = 3369 },
     GOLD        = { minScore = 2788, wingScore = 2993 },
     SILVER      = { minScore = 1415, wingScore = 2376 },
     BRONZE      = { minScore =  333, wingScore =  765 },
@@ -60,13 +60,13 @@ RR.CUTOFFS.eu.alliance = {
 }
 
 RR.CUTOFFS.us.all = {
-    top100Score = 4255,
-    CHALLENGER  = { minScore = 4130, wingScore = 4158 },
-    GRANDMASTER = { minScore = 4005, wingScore = 4028 },
-    MASTER      = { minScore = 3833, wingScore = 3897 },
-    DIAMOND     = { minScore = 3591, wingScore = 3666 },
+    top100Score = 4257,
+    CHALLENGER  = { minScore = 4131, wingScore = 4165 },
+    GRANDMASTER = { minScore = 4007, wingScore = 4029 },
+    MASTER      = { minScore = 3835, wingScore = 3899 },
+    DIAMOND     = { minScore = 3593, wingScore = 3666 },
     EMERALD     = { minScore = 3385, wingScore = 3471 },
-    PLATINUM    = { minScore = 3063, wingScore = 3187 },
+    PLATINUM    = { minScore = 3063, wingScore = 3188 },
     GOLD        = { minScore = 2686, wingScore = 2913 },
     SILVER      = { minScore = 1196, wingScore = 2155 },
     BRONZE      = { minScore =  325, wingScore =  664 },
@@ -74,12 +74,12 @@ RR.CUTOFFS.us.all = {
 }
 
 RR.CUTOFFS.us.horde = {
-    top100Score = 4255,
-    CHALLENGER  = { minScore = 3966, wingScore = 4158 },
+    top100Score = 4257,
+    CHALLENGER  = { minScore = 3966, wingScore = 4165 },
     GRANDMASTER = { minScore = 3912, wingScore = 3939 },
-    MASTER      = { minScore = 3723, wingScore = 3817 },
-    DIAMOND     = { minScore = 3565, wingScore = 3644 },
-    EMERALD     = { minScore = 3354, wingScore = 3459 },
+    MASTER      = { minScore = 3724, wingScore = 3818 },
+    DIAMOND     = { minScore = 3565, wingScore = 3645 },
+    EMERALD     = { minScore = 3354, wingScore = 3460 },
     PLATINUM    = { minScore = 3077, wingScore = 3180 },
     GOLD        = { minScore = 2686, wingScore = 2881 },
     SILVER      = { minScore = 1196, wingScore = 2155 },
@@ -88,12 +88,12 @@ RR.CUTOFFS.us.horde = {
 }
 
 RR.CUTOFFS.us.alliance = {
-    top100Score = 4255,
-    CHALLENGER  = { minScore = 4155, wingScore = 4158 },
-    GRANDMASTER = { minScore = 4099, wingScore = 4127 },
-    MASTER      = { minScore = 3901, wingScore = 4000 },
-    DIAMOND     = { minScore = 3723, wingScore = 3812 },
-    EMERALD     = { minScore = 3485, wingScore = 3604 },
+    top100Score = 4257,
+    CHALLENGER  = { minScore = 4159, wingScore = 4165 },
+    GRANDMASTER = { minScore = 4102, wingScore = 4131 },
+    MASTER      = { minScore = 3903, wingScore = 4002 },
+    DIAMOND     = { minScore = 3724, wingScore = 3813 },
+    EMERALD     = { minScore = 3486, wingScore = 3605 },
     PLATINUM    = { minScore = 3140, wingScore = 3276 },
     GOLD        = { minScore = 2686, wingScore = 2924 },
     SILVER      = { minScore = 1196, wingScore = 2155 },
@@ -102,13 +102,13 @@ RR.CUTOFFS.us.alliance = {
 }
 
 RR.CUTOFFS.all.all = {
-    top100Score = 4268,
-    CHALLENGER  = { minScore = 4138, wingScore = 4181 },
-    GRANDMASTER = { minScore = 4023, wingScore = 4066 },
-    MASTER      = { minScore = 3876, wingScore = 3938 },
-    DIAMOND     = { minScore = 3630, wingScore = 3719 },
-    EMERALD     = { minScore = 3448, wingScore = 3533 },
-    PLATINUM    = { minScore = 3108, wingScore = 3251 },
+    top100Score = 4270,
+    CHALLENGER  = { minScore = 4140, wingScore = 4188 },
+    GRANDMASTER = { minScore = 4025, wingScore = 4070 },
+    MASTER      = { minScore = 3877, wingScore = 3939 },
+    DIAMOND     = { minScore = 3630, wingScore = 3720 },
+    EMERALD     = { minScore = 3448, wingScore = 3534 },
+    PLATINUM    = { minScore = 3108, wingScore = 3252 },
     GOLD        = { minScore = 2746, wingScore = 2967 },
     SILVER      = { minScore = 1324, wingScore = 2284 },
     BRONZE      = { minScore =  330, wingScore =  723 },
@@ -116,13 +116,13 @@ RR.CUTOFFS.all.all = {
 }
 
 RR.CUTOFFS.all.horde = {
-    top100Score = 4268,
-    CHALLENGER  = { minScore = 4000, wingScore = 4181 },
-    GRANDMASTER = { minScore = 3950, wingScore = 3975 },
-    MASTER      = { minScore = 3776, wingScore = 3863 },
-    DIAMOND     = { minScore = 3623, wingScore = 3699 },
-    EMERALD     = { minScore = 3418, wingScore = 3520 },
-    PLATINUM    = { minScore = 3116, wingScore = 3235 },
+    top100Score = 4270,
+    CHALLENGER  = { minScore = 4000, wingScore = 4189 },
+    GRANDMASTER = { minScore = 3951, wingScore = 3976 },
+    MASTER      = { minScore = 3777, wingScore = 3864 },
+    DIAMOND     = { minScore = 3623, wingScore = 3700 },
+    EMERALD     = { minScore = 3418, wingScore = 3521 },
+    PLATINUM    = { minScore = 3116, wingScore = 3236 },
     GOLD        = { minScore = 2747, wingScore = 2917 },
     SILVER      = { minScore = 1326, wingScore = 2286 },
     BRONZE      = { minScore =  330, wingScore =  724 },
@@ -130,13 +130,13 @@ RR.CUTOFFS.all.horde = {
 }
 
 RR.CUTOFFS.all.alliance = {
-    top100Score = 4268,
-    CHALLENGER  = { minScore = 4178, wingScore = 4181 },
-    GRANDMASTER = { minScore = 4127, wingScore = 4152 },
-    MASTER      = { minScore = 3945, wingScore = 4036 },
-    DIAMOND     = { minScore = 3773, wingScore = 3859 },
-    EMERALD     = { minScore = 3543, wingScore = 3658 },
-    PLATINUM    = { minScore = 3180, wingScore = 3330 },
+    top100Score = 4270,
+    CHALLENGER  = { minScore = 4182, wingScore = 4188 },
+    GRANDMASTER = { minScore = 4130, wingScore = 4156 },
+    MASTER      = { minScore = 3947, wingScore = 4038 },
+    DIAMOND     = { minScore = 3775, wingScore = 3861 },
+    EMERALD     = { minScore = 3544, wingScore = 3659 },
+    PLATINUM    = { minScore = 3181, wingScore = 3330 },
     GOLD        = { minScore = 2745, wingScore = 2964 },
     SILVER      = { minScore = 1323, wingScore = 2283 },
     BRONZE      = { minScore =  330, wingScore =  722 },
